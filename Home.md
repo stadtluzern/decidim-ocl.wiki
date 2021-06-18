@@ -30,3 +30,8 @@ Diese Spalte ermöglicht der Auftraggeberin, ein Ticket auf der Produktionsumgeb
 Hier befinden sich alle erledigten Tickets.
 
 ## Labels
+### Bugs
+
+### bitte umsetzen
+
+...
