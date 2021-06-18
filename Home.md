@@ -1,6 +1,8 @@
-# Prozessdokumentation (Tickets, Columns, Workflow, Deployments)
+# Prozessdokumentation
 
-Wir haben im [Project OCL](https://github.com/stadtluzern/decidim-ocl/projects/1) den folgenden Workflow definiert, wie ein [Issue](https://github.com/stadtluzern/decidim-ocl/issues) von der Idee bis auf die Produktion wandert.
+Wir haben im [Project OCL](https://github.com/stadtluzern/decidim-ocl/projects/1) den folgenden Workflow definiert, wie ein [Issue](https://github.com/stadtluzern/decidim-ocl/issues) 
+
+Wir arbeiten Ticket-basiert im [Project OCL](https://github.com/stadtluzern/decidim-ocl/projects/1). Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
 
 ## Spalte "Backlog/Ideen"
 In dieser Spalte werden Ideen als Issue festgehalten.
