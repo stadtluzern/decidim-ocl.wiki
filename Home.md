@@ -1,8 +1,6 @@
 # Prozessdokumentation
 
-Wir haben im [Project OCL](https://github.com/stadtluzern/decidim-ocl/projects/1) den folgenden Workflow definiert, wie ein [Issue](https://github.com/stadtluzern/decidim-ocl/issues) 
-
-Wir arbeiten Ticket-basiert im [Project OCL](https://github.com/stadtluzern/decidim-ocl/projects/1). Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
+Wir arbeiten Ticket-basiert unter [Projects - OCL](https://github.com/stadtluzern/decidim-ocl/projects/1). Der Workflow eines Tickets (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
 
 ## Spalten
 ### "Backlog/Ideen"
