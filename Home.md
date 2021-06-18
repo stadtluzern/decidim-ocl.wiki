@@ -27,9 +27,8 @@ Diese Spalte ermöglicht der Auftraggeberin, ein Ticket auf der Produktionsumgeb
 ### "Done"
 Hier befinden sich alle erledigten Tickets.
 
-## Labels
+## Labels (WIP)
 ### Bugs
 
 ### bitte umsetzen
 
-...
