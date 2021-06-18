@@ -9,7 +9,7 @@ Wir arbeiten Ticket-basiert unter [Projects - OCL](https://github.com/stadtluzer
 
 ## Spalten
 ### Backlog (nicht im Budget 2021)
-In dieser Spalte werden Ideen als Issue festgehalten, welche noch nicht für die Umsetzung entschieden sind. Das Backlog ist priorisiert.
+In dieser Spalte werden Ideen als Issue festgehalten, welche noch nicht für die Umsetzung im Rahmen des Projektes bis Ende 2021 entschieden sind. Das Backlog ist priorisiert.
 
 ### Aufwandschätzung
 Ein Issue in dieser Spalte soll durch einen Entwickler analysiert und der Aufwand zur Umsetzung grob geschätzt werden.
