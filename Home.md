@@ -27,8 +27,6 @@ Diese Spalte ermöglicht der Auftraggeberin, ein Ticket auf der Produktionsumgeb
 ### Done
 Hier befinden sich alle erledigten Tickets.
 
-## Labels (WIP)
-### Bugs
-
-### bitte umsetzen
-
+## Offene Punkte
+* welche Labels wollen wir verwenden?
+* wo Deployment Termine und Blocker festhalten?
