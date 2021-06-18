@@ -2,11 +2,12 @@
 
 Wir arbeiten Ticket-basiert unter [Projects - OCL](https://github.com/stadtluzern/decidim-ocl/projects/1). Der Workflow eines [Tickets](https://github.com/stadtluzern/decidim-ocl/issues) (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
 
-## Spalten
+## Allgemeine Regeln
 * Bei priorisierten Spalten haben die Issues zuoberst immer die höchste Priorität
 * Wenn Antwort erwartet wird, ist das Issue der entsprechenden Person zuzuweisen
 * Wer zuletzt an einem Issue arbeitet, stellt sicher, dass das Issue in der richtigen Spalte ist
 
+## Spalten
 ### Backlog (nicht im Budget 2021)
 In dieser Spalte werden Ideen als Issue festgehalten, welche noch nicht für die Umsetzung entschieden sind. Das Backlog ist priorisiert.
 
