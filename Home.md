@@ -21,7 +21,7 @@ Ein Issue in dieser Spalte soll im entsprechenden Monat umgesetzt werden. Die Sp
 Wird ein Issue durch einen Entwickler umgesetzt, wird es in diese Spalte verschoben. Zudem wird die Person, die daran arbeitet, als Assignees zugewiesen (damit auf einen Blick ersichtlich ist, wer an was arbeitet). Die Zuweisung erfolgt in der Regel am Weekly Standup Meeting.
 
 ### Review
-Jedes Ticket wird nach der Umsetzung durch eine zweite Person geprüft, getestet und Feedback gegeben. Zudem können in dieser Spalte auch Tickets abgelegt werden, bei denen eine Antwort ausstehend ist. 
+Jedes Ticket wird nach der Umsetzung durch eine zweite Person geprüft, getestet und Feedback gegeben. Zudem können in dieser Spalte auch Tickets abgelegt werden, bei denen eine Antwort ausstehend ist.
 
 ### Testable on Integration
 Hier befinden sich Tickets, die umgesetzt wurden und auf der Integrationsumgebung getestet werden können. Sobald die Auftraggeberin das OK gibt, wird das Ticket auf die Produktionsumgebung deployed. Das OK erfolgt in Form eines kurzen Textes. Beim Deployment auf die Produktion prüft die Auftragnehmerin, dass die Issues OK sind und fragt gegebenenfalls nach, falls noch kein Feedback vorliegt.
@@ -37,5 +37,49 @@ Diese Spalte ermöglicht der Auftraggeberin, ein Ticket auf der Produktionsumgeb
 ### Done
 Hier befinden sich alle erledigten Tickets. Issues initiiert durch die Auftraggeberin werden von ihr in diese Spalte geschoben. Analog werden Issues von der Auftragnehmerin nach Done verschoben, wenn erledigt.
 
+## Workflow für Entwickler
+### Aufwandschätzung
+Hat es Tickets die noch geschätzt werden müssen?
+Wir gehen durch die Tickets und geben entweder eine Schätzung ab oder weisen das Ticket jemandem mit dem nötigen Know-how zu.
+
+Wenn es offene Fragen gibt, wird das Ticket allen Personen zugewiesen, die dazu Input geben könnten.
+
+### Ready [Monatsname]
+Wir nehmen uns die Tickets aus dem frühesten Monat und arbeiten sie der Reihenfolge nach durch.
+
+Wenn diese Spalte leer ist gehen wir zum nächsten Monat über.
+
+Wir bewegen das Ticket woran wir momentan Arbeiten nach [In Progress](### In Progress).
+
+### In Progress
+Hier befinden sich Tickets an denen momentan gearbeitet wird.
+
+Wenn man fertig mit der Arbeit ist, kann man das Ticket schliessen und nach Review verschieben.
+
+[Dies ist automatisiert möglich, per commit oder PR.](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
+
+### Review
+Hier befinden sich Tickets, die noch ein Review benötigen oder noch nicht auf die Integration deployed wurden.
+
+Falls man ein Review des Tickets möchte, kann man das Ticket der/den gewünschten Person/en zuweisen.
+
+Ein Ticket wird nach [Testable on Integration](### Testable on Integration) verschoben sobald es auf der Integration deployed wurde.
+
+### Testable on Integration
+Hier liegen Tickets die vom Kunden getestet werden / wurden.
+
+Tickets die bereit sind für die Produktion können deployed werden und dann nach [Deployed on Production](### Deployed on Production) verschoben werden.
+
+> **Notiz**:
+> Wir haben noch keinen offiziellen Weg um ein Ticket als ready for production zu markieren.
+>
+> **Vorschlag**:
+> Ein Label namens _`ready for production`_
+### Deployed on Production
+Hier liegen Tickets, die ein letztes Mal vom Kunden abgenommen werden.
+
+In dieser Spalte müssen wir nichts mehr machen.
+
 ## Offene Punkte
 * welche Labels wollen wir verwenden?
+  * _`ready_for_production`_ Um getestete Tickets auf der Integration als bereit für ein Deployment auf Produktion zu kennzeichnen.
