@@ -49,7 +49,7 @@ Wir nehmen uns die Tickets aus dem frühesten Monat und arbeiten sie der Reihenf
 
 Wenn diese Spalte leer ist gehen wir zum nächsten Monat über.
 
-Wir bewegen das Ticket woran wir momentan Arbeiten nach [In Progress](### In Progress).
+Wir bewegen das Ticket woran wir momentan Arbeiten nach `In Progress`.
 
 ### In Progress
 Hier befinden sich Tickets an denen momentan gearbeitet wird.
@@ -63,12 +63,12 @@ Hier befinden sich Tickets, die noch ein Review benötigen oder noch nicht auf d
 
 Falls man ein Review des Tickets möchte, kann man das Ticket der/den gewünschten Person/en zuweisen.
 
-Ein Ticket wird nach [Testable on Integration](### Testable on Integration) verschoben sobald es auf der Integration deployed wurde.
+Ein Ticket wird nach `Testable on Integration` verschoben sobald es auf der Integration deployed wurde.
 
 ### Testable on Integration
 Hier liegen Tickets die vom Kunden getestet werden / wurden.
 
-Tickets die bereit sind für die Produktion können deployed werden und dann nach [Deployed on Production](### Deployed on Production) verschoben werden.
+Tickets die bereit sind für die Produktion können deployed werden und dann nach `Deployed on Production` verschoben werden.
 
 > **Notiz**:
 > Wir haben noch keinen offiziellen Weg um ein Ticket als ready for production zu markieren.
