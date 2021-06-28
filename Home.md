@@ -14,7 +14,7 @@ In dieser Spalte werden Ideen als Issue festgehalten, welche noch nicht für die
 ### Aufwandschätzung
 Ein Issue in dieser Spalte soll durch einen Entwickler analysiert und der Aufwand zur Umsetzung grob geschätzt werden.
 
-### [Monatsnamen]
+### Ready [Monatsname]
 Ein Issue in dieser Spalte soll im entsprechenden Monat umgesetzt werden. Die Spalte ist priorisiert.
 
 ### In progress
