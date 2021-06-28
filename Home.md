@@ -82,4 +82,6 @@ In dieser Spalte müssen wir nichts mehr machen.
 
 ## Offene Punkte
 * welche Labels wollen wir verwenden?
-  * _`ready_for_production`_ Um getestete Tickets auf der Integration als bereit für ein Deployment auf Produktion zu kennzeichnen.
+  * _`ready_for_production`_ um getestete Tickets auf der Integration als bereit für ein Deployment auf Produktion zu kennzeichnen.
+  * _`question`_ oder _`feedback` um Tickets zu markieren, die noch Feedback benötigen / offene Fragen haben.
+    * Brauchen wir beide? _`question`_ ist default auf GitHub, _`feedback`_ ist von uns.
