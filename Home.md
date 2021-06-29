@@ -45,27 +45,24 @@ Ein Issue in dieser Spalte soll im entsprechenden Monat umgesetzt werden. Die Sp
 Wird ein Issue durch einen Entwickler umgesetzt, wird es in diese Spalte verschoben. Zudem wird die Person, die daran arbeitet, als Assignees zugewiesen (damit auf einen Blick ersichtlich ist, wer an was arbeitet). Die Zuweisung erfolgt in der Regel am Weekly Standup Meeting.
 
 > **Developer Workflow**:
-> Hier befinden sich Tickets an denen momentan gearbeitet wird.
-  Wenn man fertig mit der Arbeit ist, kann man das Ticket schliessen und nach [Review](#review) verschieben.
+> Wenn man fertig ist mit der Arbeit an einem Ticket, schliesst man es  und verschiebt es nach [Review](#review).
   [Dies ist automatisiert möglich, per commit oder PR.](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
 
 ### Review
 Jedes Ticket wird nach der Umsetzung durch eine zweite Person geprüft, getestet und Feedback gegeben. Zudem können in dieser Spalte auch Tickets abgelegt werden, bei denen eine Antwort ausstehend ist.
 
 > **Developer Workflow**:
-> Hier befinden sich Tickets, die noch ein Review benötigen oder noch nicht auf die Integration deployed wurden.
-  Falls man ein Review des Tickets möchte, kann man das Ticket der/den gewünschten Person/en zuweisen.
-  Ein Ticket wird nach [Testable on Integration](#testable-on-integration) verschoben sobald es auf der Integration deployed wurde.
+> Das Ticket wird der/den gewünschten Person/en zugewiesen, die das Ticket reviewen soll/en.
+  Nach einem Deployment auf der Integration wird ein Ticket nach [Testable on Integration](#testable-on-integration) verschoben.
 
 ### Testable on Integration
 Hier befinden sich Tickets, die umgesetzt wurden und auf der Integrationsumgebung getestet werden können. Sobald die Auftraggeberin das OK gibt, wird das Ticket auf die Produktionsumgebung deployed. Das OK erfolgt in Form eines kurzen Textes. Beim Deployment auf die Produktion prüft die Auftragnehmerin, dass die Issues OK sind und fragt gegebenenfalls nach, falls noch kein Feedback vorliegt.
 
 > **Developer Workflow**:
-> Hier liegen Tickets die von dem/der Auftraggeber/in getestet werden/wurden.
-> Tickets die bereit sind für die Produktion können deployed werden und dann nach [Deployed on Production](#deployed-on-production) verschoben werden.
+> Nach einem Deployment auf der Produktion wird ein Ticket nach [Deployed on Production](#deployed-on-production) verschoben.
 
 > **Notiz**:
-> Wir haben noch keinen offiziellen Weg um ein Ticket als ready for production zu markieren.
+> Bis jetzt wird ein Ticket per Text im Ticket markiert um es als ready for production zu markieren. Dies ist von aussen nicht ersichtlich.
 >
 > **Vorschlag**:
 > Ein Label namens _`ready for production`_
