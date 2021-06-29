@@ -19,8 +19,6 @@
     + [Deployed on Production](#deployed-on-production-1)
   * [Offene Punkte](#offene-punkte)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 # Prozessdokumentation
 
 Wir arbeiten Ticket-basiert unter [Projects - OCL](https://github.com/stadtluzern/decidim-ocl/projects/1). Der Workflow eines [Tickets](https://github.com/stadtluzern/decidim-ocl/issues) (auch Issue genannt) verläuft durch die folgenden Spalten von links nach rechts.
@@ -95,7 +93,7 @@ Ein Ticket wird nach [Testable on Integration](#testable-on-integration) verscho
 
 ### Testable on Integration
 
-Hier liegen Tickets die vom Kunden getestet werden / wurden.
+Hier liegen Tickets die von dem/der Auftraggeber/in getestet werden/wurden.
 
 Tickets die bereit sind für die Produktion können deployed werden und dann nach [Deployed on Production](#deployed-on-production) verschoben werden.
 
@@ -107,7 +105,7 @@ Tickets die bereit sind für die Produktion können deployed werden und dann nac
 
 ### Deployed on Production
 
-Hier liegen Tickets, die ein letztes Mal vom Kunden abgenommen werden.
+Hier liegen Tickets, die ein letztes Mal von dem/der Auftraggeber/in abgenommen werden.
 
 In dieser Spalte müssen wir nichts mehr machen.
 
