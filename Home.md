@@ -62,7 +62,7 @@ Hier befinden sich Tickets, die umgesetzt wurden und auf der Integrationsumgebun
 > Nach einem Deployment auf der Produktion wird ein Ticket nach [Deployed on Production](#deployed-on-production) verschoben.
 
 > **Notiz**:
-> Bis jetzt wird ein Ticket per Text im Ticket markiert um es als ready for production zu markieren. Dies ist von aussen nicht ersichtlich.
+> Ein Ticket wird per Text als ok dokumentiert und mit dem Tag "ready for production" markiert und somit gut sichtbar.
 >
 > **Vorschlag**:
 > Ein Label namens _`ready for production`_
@@ -81,6 +81,5 @@ Hier befinden sich alle erledigten Tickets. Issues initiiert durch die Auftragge
 ## Offene Punkte
 
 * Welche Labels wollen wir verwenden?
-  * _`ready_for_production`_ um getestete Tickets auf der Integration als bereit für ein Deployment auf Produktion zu kennzeichnen.
   * _`question`_ oder _`feedback` um Tickets zu markieren, die noch Feedback benötigen / offene Fragen haben.
     * Brauchen wir beide? _`question`_ ist default auf GitHub, _`feedback`_ ist von uns.
